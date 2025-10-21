@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venta y Distribución de Insumos FTTH  "Y & E"</title>
+<link rel="icon" href="logo.png" type="image/png">
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+    body { background-color: #f5f5f5; color: #333; }
+
+    
+    /* Header moderno */
+    header {
+        background: linear-gradient(90deg, #0077b6, #023e8a);
+        color: #fff;
+        padding: 15px 20px;
+    }
+    .header-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+    .logo h1 {
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+    nav a {
+        color: #fff;
+        margin-left: 25px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+        .header-wrapper {
+            flex-direction: column;
+            gap: 10px;
+        }
+        nav a {
+            margin-left: 10px;
+            font-size: 0.95rem;
+        }
+        .logo h1 {
+            font-size: 1.3rem;
+        }
+    }
+
+    /* Hero */
+    .hero {
+        background-color: #90e0ef;
+        padding: 60px 20px;
+        text-align: center;
+    }
+    .hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.2rem; }
+
+    /* Slider */
+    .slider-container {
+        max-width: 900px;
+        margin: 40px auto;
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        background: #fff;
+    }
+    .slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+    .slide {
+        min-width: 100%;
+        padding: 40px;
+        text-align: center;
+    }
+    .slide img { width: 200px; height: 200px; object-fit: contain; margin-bottom: 20px; }
+    .slider-buttons {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        transform: translateY(-50%);
+    }
+    .slider-buttons button {
+        background-color: rgba(0,0,0,0.5);
+        border: none;
+        color: #fff;
+        font-size: 2rem;
+        padding: 10px 15px;
+        cursor: pointer;
+        border-radius: 50%;
+    }
+
+    /* Botón catálogo debajo del slider */
+    .btn-catalogo {
+        display:inline-block;
+        margin:20px auto;
+        padding:12px 20px;
+        background:#0077b6;
+        color:#fff;
+        border-radius:5px;
+        font-weight:bold;
+        text-decoration:none;
+        text-align:center;
+    }
+
+    /* Sección Nosotros */
+    #nosotros {
+        background-color: #e0f7fa;
+        color: #023e8a;
+        padding: 60px 20px;
+        text-align: center;
+    }
+    #nosotros h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+    #nosotros p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto 15px;
+    }
+
+    /* Sección Contacto */
+    .contacto {
+        background-color: #0077b6;
+        color: #fff;
+        text-align: center;
+        padding: 50px 20px;
+    }
+    .contacto a { color: #ffd60a; text-decoration: none; }
+    .contacto form {
+        max-width:600px; 
+        margin: 30px auto; 
+        text-align:left; 
+        display:flex; 
+        flex-direction:column; 
+        gap:15px;
+    }
+    .contacto input, .contacto textarea, .contacto select {
+        padding:10px; 
+        border-radius:5px; 
+        border:none; 
+        width:100%;
+    }
+    .contacto button {
+        padding:12px; 
+        background-color:#ffd60a; 
+        color:#023e8a; 
+        border:none; 
+        border-radius:5px; 
+        font-weight:bold; 
+        cursor:pointer;
+        transition:0.3s;
+    }
+    .contacto button:hover {
+        background-color: #ffc107;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #023e8a;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    @media (max-width: 768px){
+        .hero h1 { font-size: 2rem; }
+        .slide img { width: 150px; height: 150px; }
+    }
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: transform 0.2s ease;
+}
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="header-wrapper">
+        <div class="logo">
+            <img src="logo.png" alt="Logo FTTH">
+            <h1>Venta y Distribución de Insumos FTTH "Y & E"</h1>
+        </div>
+        <nav>
+            <a href="#slider">Productos y Servicios</a>
+            <a href="productos.html">Catálogo</a> <!-- ✅ Nuevo enlace -->
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Conectando tu hogar con Fibra Óptica</h1>
+    <p>Distribuimos insumos FTTH de alta calidad para tus proyectos de telecomunicaciones.</p>
+</section>
+
+<section id="slider" class="slider-container">
+    <div class="slider">
+        <div class="slide">
+            <img src="img/cable.png" alt="Cable de Fibra Óptica">
+            <h2>Cable de Fibra Óptica</h2>
+            <p>Alta calidad y durabilidad para instalaciones FTTH.</p>
+        </div>
+        <div class="slide">
+            <img src="img/conector.png" alt="Conectores">
+            <h2>Conectores</h2>
+            <p>Conectores rápidos y seguros para tus redes de fibra óptica.</p>
+        </div>
+        <div class="slide">
+            <img src="img/caja_terminal.png" alt="Cajas Terminales">
+            <h2>Cajas Terminales</h2>
+            <p>Protección y organización para conexiones FTTH.</p>
+        </div>
+        <div class="slide">
+            <img src="img/herramientas.png" alt="Herramientas">
+            <h2>Herramientas</h2>
+            <p>Todo la herramienta necesaria para conexiones FTTH.</p>
+        </div>
+    </div>
+    <div class="slider-buttons">
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+    </div>
+</section>
+
+<!-- ✅ Botón debajo del slider -->
+<div style="text-align:center;">
+    <a href="productos.html" class="btn-catalogo">Ver Catálogo Completo</a>
+</div>
+
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos una empresa dedicada a la distribución de insumos FTTH, ofreciendo productos de alta calidad para garantizar el éxito de tus proyectos de fibra óptica.</p>
+    <p>Nuestro objetivo es brindar soluciones confiables, con asesoría técnica y atención personalizada para cada cliente.</p>
+</section>
+
+<section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>Teléfono: <a href="tel:+573137719399">+57 313 7719399</a></p>
+    <p>Email: <a href="mailto:ventasftthye@gmail.com">ventasftthye@gmail.com</a></p>
+    <p>Dirección: Calle 123 #45-67, Quibdó, Colombia</p>
+
+    <!-- Formulario mejorado -->
+   <form action="https://docs.google.com/forms/d/e/1FAIpQLSeWBUNxwnqtlfWfYicLIwvQ6MMEhnx5mcC6i1dqhwiAbaEEwg/formResponse" method="POST" target="hidden_iframe" onsubmit="this.submit(); this.reset(); alert('Gracias — tu mensaje ha sido enviado.');">
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="entry.829466637" placeholder="Tu nombre" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="entry.2064021353" placeholder="Tu email" required>
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="entry.190220121" placeholder="Tu número de teléfono" required>
+
+    <label for="producto">Producto de interés:</label>
+    <select id="producto" name="entry.1911767509" required>
+        <option value="">Selecciona un producto</option>
+        <option value="Cable de Fibra Óptica">Cable de Fibra Óptica</option>
+        <option value="Conectores">Conectores</option>
+        <option value="Cajas Terminales">Cajas Terminales</option>
+        <option value="Herramientas">Herramientas</option>
+        <option value="Otros">Otros</option>
+    </select>
+
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="entry.476339264" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+
+    <button type="submit">Enviar</button>
+</form>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+
+
+</section>
+
+<footer>
+    <p>&copy; 2025 Venta y Distribución de Insumos FTTH "Y & E". Todos los derechos reservados.</p>
+</footer>
+
+<script>
+const slider = document.querySelector('.slider');
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prev');
+const nextBtn = document.getElementById('next');
+let index = 0;
+
+function showSlide(i) {
+    if(i < 0) index = slides.length - 1;
+    else if(i >= slides.length) index = 0;
+    else index = i;
+    slider.style.transform = 'translateX(' + (-index * 100) + '%)';
+}
+
+prevBtn.addEventListener('click', () => showSlide(index - 1));
+nextBtn.addEventListener('click', () => showSlide(index + 1));
+
+// Autoplay
+setInterval(() => showSlide(index + 1), 5000);
+
+// Manejo del formulario
+document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert("Mensaje enviado. Gracias por contactarnos.");
+    this.reset();
+});
+</script>
+<a href="https://wa.me/573137719399" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+
+</body>
+</html>
+
+
+
+
+

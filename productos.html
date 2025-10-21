@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos - Insumos FTTH "Y & E"</title>
+<link rel="icon" href="logo.png" type="image/png">
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+    body { background-color: #f5f5f5; color: #333; }
+
+    /* Header */
+    header {
+        background: linear-gradient(90deg, #0077b6, #023e8a);
+        color: #fff;
+        padding: 15px 20px;
+    }
+    .header-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .logo img { width: 60px; height: 60px; }
+    .logo h1 { font-size: 1.5rem; font-weight: bold; }
+    nav a {
+        color: #fff; margin-left: 25px; text-decoration: none;
+        font-weight: bold; transition: 0.3s;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    /* Productos Grid */
+    .productos-container {
+        max-width: 1200px;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 0 20px;
+    }
+    .producto {
+        background: #fff;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .producto img {
+        width: 100%; height: 180px; object-fit: contain; margin-bottom: 10px;
+    }
+    .producto h3 { margin-bottom: 10px; color: #023e8a; }
+    .producto p { font-size: 0.95rem; margin-bottom: 10px; }
+    .producto .precio { font-weight: bold; margin-bottom: 10px; color: #0077b6; }
+    .producto a {
+        display: inline-block; padding: 10px 15px;
+        background: #25d366; color: #fff; text-decoration: none;
+        border-radius: 5px; font-weight: bold;
+    }
+    .producto a:hover { background: #1ebe57; }
+
+    /* Botón Volver */
+    .volver {
+        text-align: center;
+        margin: 30px 0;
+    }
+    .volver a {
+        padding: 12px 20px;
+        background: #023e8a;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+    .volver a:hover { background: #0353a4; }
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: transform 0.2s ease;
+}
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="header-wrapper">
+        <div class="logo">
+            <img src="logo.png" alt="Logo FTTH">
+            <h1>Venta y Distribución de Insumos FTTH "Y & E"</h1>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos y Servicios</a>
+            <a href="index.html#contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<section class="productos-container">
+
+    <div class="producto">
+        <img src="img/cable_drop.png" alt="Cable Drop FTTH">
+        <h3>Cable Drop FTTH</h3>
+        <p>Ideal para instalaciones aéreas y domiciliarias.</p>
+        <p class="precio">Consultar Precio</p>
+        <a href="https://wa.me/573137719399?text=Hola,%20estoy%20interesado%20en%20este%20producto:%20Cable%20Drop%20FTTH">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+        <img src="img/conector_sc_apc.png" alt="Conector SC/APC">
+        <h3>Conector SC/APC</h3>
+        <p>Excelente precisión y baja pérdida óptica.</p>
+        <p class="precio">Consultar Precio</p>
+        <a href="https://wa.me/573137719399?text=Hola,%20estoy%20interesado%20en%20este%20producto:%20Conector%20SC/APC">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+        <img src="img/CajaTerminal16Puertos.png" alt="Caja Terminal 16 Puertos">
+        <h3>Caja Terminal 16 Puertos</h3>
+        <p>Protección y organización para conexiones múltiples.</p>
+        <p class="precio">Consultar Precio</p>
+        <a href="https://wa.me/573137719399?text=Hola,%20estoy%20interesado%20en%20este%20producto:%20Caja%20Terminal%2016%20Puertos">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+        <img src="img/herramienta_pelar.png" alt="Herramienta de Pelado">
+        <h3>Herramienta de Pelado</h3>
+        <p>Precisión para corte y preparación de fibra.</p>
+        <p class="precio">Consultar Precio</p>
+        <a href="https://wa.me/573137719399?text=Hola,%20estoy%20interesado%20en%20este%20producto:%20Herramienta%20de%20Pelado">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+        <img src="img/patch_cord.png" alt="Patch Cord 3m">
+        <h3>Patch Cord 3m</h3>
+        <p>Conectividad rápida y segura para redes FTTH.</p>
+        <p class="precio">Consultar Precio</p>
+        <a href="https://wa.me/573137719399?text=Hola,%20estoy%20interesado%20en%20este%20producto:%20Patch%20Cord%203m">Comprar por WhatsApp</a>
+    </div>
+
+</section>
+
+<div class="volver">
+    <a href="index.html">← Volver al Inicio</a>
+</div>
+<a href="https://wa.me/573137719399" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+</body>
+</html>
+
+
+
